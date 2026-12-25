@@ -8,7 +8,7 @@
   <a href="https://github.com/kgsarath06">
     <img src="https://img.shields.io/badge/GitHub-@kgsarath06-0D1117?style=flat-square&logo=github&logoColor=00E5FF" alt="GitHub" />
   </a>
-  <a href="https://github.com/kgsarath06/EYVA">
+  <a href="https://github.com/kgsarath06/EYVA-AI">
     <img src="https://img.shields.io/badge/Featured-EYVA%20AI-0D1117?style=flat-square&logo=googlegemini&logoColor=818CF8" alt="EYVA AI" />
   </a>
   <img src="https://img.shields.io/github/followers/kgsarath06?label=Followers&style=flat-square&color=00E5FF&labelColor=0D1117" alt="GitHub Followers" />
@@ -72,7 +72,7 @@ An AI-powered desktop voice assistant designed for natural human-computer intera
 | **Desktop Interface** | Modern neon-inspired native desktop UI engineered with Python and PySide6 |
 
 <p>
-  <a href="https://github.com/kgsarath06/EYVA">
+  <a href="https://github.com/kgsarath06/EYVA-AI">
     <img src="https://img.shields.io/badge/View%20Repository-EYVA%20AI%20%E2%86%92-00E5FF?style=for-the-badge&logo=github&logoColor=070B14" alt="View EYVA AI Repository" />
   </a>
 </p>
@@ -107,12 +107,6 @@ An AI-powered desktop voice assistant designed for natural human-computer intera
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=kgsarath06&background=0D1117&border=1E293B&stroke=1E293B&ring=00E5FF&fire=818CF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00E5FF&sideLabels=94A3B8&dates=64748B&border_radius=10" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=kgsarath06&bg_color=0D1117&color=94A3B8&line=00E5FF&point=818CF8&area=true&area_color=00E5FF&border_color=1E293B&radius=10&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
 </div>
 
 ---
