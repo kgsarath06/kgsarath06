@@ -1,0 +1,139 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#090D1A"/>
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 150) rotate(90) scale(180 240)">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="leftGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 40) rotate(45) scale(340 200)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="neonLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+
+    <linearGradient id="topEdge" x1="120" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#818CF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="ringGrad" x1="910" y1="70" x2="1070" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1E293B" fill-opacity="0.65"/>
+    </pattern>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="298" rx="16"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes wave {
+        0%, 100% { transform: scaleY(0.45); opacity: 0.7; }
+        50% { transform: scaleY(1); opacity: 1; }
+      }
+      @keyframes orbit {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      .dot-pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      .bar { transform-box: fill-box; transform-origin: center; animation: wave 1.8s ease-in-out infinite; }
+      .b1 { animation-delay: 0.0s; }
+      .b2 { animation-delay: 0.2s; }
+      .b3 { animation-delay: 0.4s; }
+      .b4 { animation-delay: 0.1s; }
+      .b5 { animation-delay: 0.35s; }
+      .b6 { animation-delay: 0.55s; }
+      .b7 { animation-delay: 0.25s; }
+      .orbit-ring { transform-box: fill-box; transform-origin: center; animation: orbit 28s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Card Background & Lighting -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#bg)"/>
+    <rect x="1" y="1" width="1198" height="298" fill="url(#grid)"/>
+    <rect x="1" y="1" width="1198" height="298" fill="url(#cyanGlow)"/>
+    <rect x="1" y="1" width="1198" height="298" fill="url(#leftGlow)"/>
+    <line x1="120" y1="1.5" x2="620" y2="1.5" stroke="url(#topEdge)" stroke-width="2"/>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="1" y="1" width="1198" height="298" rx="16" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Left Content: Identity & Positioning -->
+  <g>
+    <!-- Status Pill -->
+    <rect x="64" y="44" width="318" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="82" cy="58" r="3.5" fill="#00E5FF" filter="url(#softGlow)" class="dot-pulse"/>
+    <text x="96" y="62" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="1.6" class="mono">COMPUTER SCIENCE · PYTHON · AI</text>
+
+    <!-- Main Name -->
+    <text x="64" y="138" fill="#F8FAFC" font-size="54" font-weight="700" letter-spacing="-1.2" class="sans">Sarath Raj</text>
+
+    <!-- Neon Accent Bar -->
+    <rect x="64" y="154" width="92" height="3" rx="1.5" fill="url(#neonLine)" filter="url(#softGlow)"/>
+
+    <!-- Headline & Summary -->
+    <text x="64" y="190" fill="#E2E8F0" font-size="17" font-weight="500" class="sans">Computer Science Student · Python Developer · AI Enthusiast</text>
+    <text x="64" y="216" fill="#94A3B8" font-size="14.5" class="sans">Building intelligent software, voice AI assistants, and refined desktop interfaces.</text>
+
+    <!-- Motto -->
+    <text x="64" y="258" fill="#64748B" font-size="12.5" letter-spacing="0.4" class="mono">
+      <tspan fill="#00E5FF">//</tspan>  "Dream it. Build it. Make it real."
+    </text>
+  </g>
+
+  <!-- Right Visual: Minimal EYVA AI Voice Core Emblem -->
+  <g>
+    <circle cx="990" cy="142" r="92" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6" class="orbit-ring"/>
+    <circle cx="990" cy="142" r="70" stroke="url(#ringGrad)" stroke-width="1.5" fill="#0B1120" fill-opacity="0.65"/>
+    <circle cx="990" cy="142" r="52" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Animated Neon Audio Waveform Bars -->
+    <g filter="url(#softGlow)">
+      <rect x="958" y="128" width="4" height="28" rx="2" fill="#818CF8" class="bar b1"/>
+      <rect x="968" y="118" width="4" height="48" rx="2" fill="#38BDF8" class="bar b2"/>
+      <rect x="978" y="110" width="4" height="64" rx="2" fill="#00E5FF" class="bar b3"/>
+      <rect x="988" y="102" width="4" height="80" rx="2" fill="#00E5FF" class="bar b4"/>
+      <rect x="998" y="110" width="4" height="64" rx="2" fill="#00E5FF" class="bar b5"/>
+      <rect x="1008" y="118" width="4" height="48" rx="2" fill="#38BDF8" class="bar b6"/>
+      <rect x="1018" y="128" width="4" height="28" rx="2" fill="#818CF8" class="bar b7"/>
+    </g>
+
+    <text x="990" y="258" text-anchor="middle" fill="#64748B" font-size="10.5" font-weight="600" letter-spacing="2.2" class="mono">
+      <tspan fill="#00E5FF">EYVA AI</tspan> · VOICE CORE
+    </text>
+  </g>
+</svg>
