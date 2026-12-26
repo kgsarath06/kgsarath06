@@ -26,12 +26,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img src="profile/cards/stats-light.svg" alt="GitHub stats for kgsarath06 (sample data)" width="49%">
+  <img src="profile/cards/stats-light.svg" alt="GitHub stats for kgsarath06" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img src="profile/cards/languages-light.svg" alt="Top languages for kgsarath06 (sample data)" width="49%">
+  <img src="profile/cards/languages-light.svg" alt="Top languages for kgsarath06" width="49%">
 </picture>
 </p>
 
@@ -39,7 +39,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-light.svg" alt="Contribution graph and streak for kgsarath06 (sample data)" width="100%">
+  <img src="profile/cards/streak-light.svg" alt="Contribution graph and streak for kgsarath06" width="100%">
 </picture>
 </p>
 
