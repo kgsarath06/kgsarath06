@@ -1,0 +1,97 @@
+{
+  "username": "kgsarath06",
+  "name": "SARATH",
+  "role": "Computer Science Student | Python Developer | AI Enthusiast",
+  "location": "India",
+  "photo": "profile/assets/avatar.png",
+  "about": [
+    {
+      "message": "feat: building EYVA AI personal desktop voice assistant",
+      "date": "today"
+    },
+    {
+      "message": "chore: exploring Python, AI, ML, and PySide6 desktop UI",
+      "date": "this week"
+    },
+    {
+      "message": "release: shipped EYVA AI with Gemini API, STT and TTS",
+      "date": "last month"
+    },
+    {
+      "message": "init: started Computer Science and software dev journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "C",
+    "C++",
+    "C#",
+    "Qt",
+    "Google Gemini",
+    "VS Code",
+    "Git",
+    "GitHub",
+    "Photoshop",
+    "Premiere Pro",
+    "Canva"
+  ],
+  "projects": [
+    {
+      "name": "EYVA-AI",
+      "url": "https://github.com/kgsarath06/EYVA-AI",
+      "description": "EYVA - Evolving Your Virtual Assistant. A Python-based personal AI voice assistant.",
+      "language": "Python",
+      "tags": ["gemini-api", "pyside6", "voice-ai"]
+    },
+    {
+      "name": "kgsarath06",
+      "url": "https://github.com/kgsarath06/kgsarath06",
+      "description": "Animated square-grid GitHub profile README with daily live stats and light/dark SVG cards.",
+      "language": "JavaScript",
+      "tags": ["svg", "github-actions", "nodejs"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@kgsarath06",
+      "url": "https://instagram.com/kgsarath06",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@kgsarath06",
+      "url": "https://github.com/kgsarath06",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/kgsarath06",
+      "url": "https://linkedin.com/in/kgsarath06",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "kgsarath02@gmail.com",
+      "url": "mailto:kgsarath02@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
