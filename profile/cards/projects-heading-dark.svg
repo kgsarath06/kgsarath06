@@ -13,36 +13,15 @@
   transform-box: fill-box;
   transform-origin: center;
 }
-@keyframes hdPop0 {
-  0%, 4% { opacity: 0.2; transform: scale(0.5); }
-  9%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.2; transform: scale(0.5); }
+@keyframes hdPop {
+  0% { opacity: 0.2; transform: scale(0.5); }
+  100% { opacity: 1; transform: scale(1); }
 }
-.hs-0 { animation: hdPop0 11s ease-in-out infinite; }
-@keyframes hdPop1 {
-  0%, 7% { opacity: 0.2; transform: scale(0.5); }
-  12%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.2; transform: scale(0.5); }
-}
-.hs-1 { animation: hdPop1 11s ease-in-out infinite; }
-@keyframes hdPop2 {
-  0%, 10% { opacity: 0.2; transform: scale(0.5); }
-  15%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.2; transform: scale(0.5); }
-}
-.hs-2 { animation: hdPop2 11s ease-in-out infinite; }
-@keyframes hdPop3 {
-  0%, 13% { opacity: 0.2; transform: scale(0.5); }
-  18%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.2; transform: scale(0.5); }
-}
-.hs-3 { animation: hdPop3 11s ease-in-out infinite; }
-@keyframes hdPop4 {
-  0%, 16% { opacity: 0.2; transform: scale(0.5); }
-  21%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.2; transform: scale(0.5); }
-}
-.hs-4 { animation: hdPop4 11s ease-in-out infinite; }
+.hs-0 { animation: hdPop 0.4s ease-out 0.1s 1 both; }
+.hs-1 { animation: hdPop 0.4s ease-out 0.18s 1 both; }
+.hs-2 { animation: hdPop 0.4s ease-out 0.26s 1 both; }
+.hs-3 { animation: hdPop 0.4s ease-out 0.34s 1 both; }
+.hs-4 { animation: hdPop 0.4s ease-out 0.42s 1 both; }
 @media (prefers-reduced-motion: reduce) {
   .hd-sq { opacity: 1 !important; transform: none !important; }
 }
@@ -54,13 +33,13 @@
 }
 ]]></style>
 
-<rect x="0.75" y="0.75" width="1278.5" height="70.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
-<rect class="hd-sq hs-0" x="36" y="30" width="12" height="12" rx="3" fill="#FF5A5E"/>
-<rect class="hd-sq hs-1" x="52" y="30" width="12" height="12" rx="3" fill="#E1141A"/>
-<rect class="hd-sq hs-2" x="68" y="30" width="12" height="12" rx="3" fill="#9A1218"/>
-<rect class="hd-sq hs-3" x="84" y="30" width="12" height="12" rx="3" fill="#5A0D12"/>
-<rect class="hd-sq hs-4" x="100" y="30" width="12" height="12" rx="3" fill="#24100F"/>
-<text x="128" y="42" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700" fill="#FBF3EC" letter-spacing="1.2">SELECTED PROJECTS</text>
-<text x="1244" y="41" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#A98F8B" letter-spacing="0.8">2 REPOS</text>
+<rect x="0.75" y="0.75" width="1278.5" height="70.5" rx="16" fill="#0A0F1E" stroke="#1E2B4D" stroke-width="1.5"/>
+<rect class="hd-sq hs-0" x="36" y="30" width="12" height="12" rx="3" fill="#00F0FF"/>
+<rect class="hd-sq hs-1" x="52" y="30" width="12" height="12" rx="3" fill="#A855F7"/>
+<rect class="hd-sq hs-2" x="68" y="30" width="12" height="12" rx="3" fill="#6D28D9"/>
+<rect class="hd-sq hs-3" x="84" y="30" width="12" height="12" rx="3" fill="#2D1B69"/>
+<rect class="hd-sq hs-4" x="100" y="30" width="12" height="12" rx="3" fill="#131C35"/>
+<text x="128" y="42" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700" fill="#EAF6FF" letter-spacing="1.2">SELECTED PROJECTS</text>
+<text x="1244" y="41" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#8B9DC3" letter-spacing="0.8">2 REPOS</text>
 
 </svg>

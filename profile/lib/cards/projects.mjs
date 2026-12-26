@@ -37,12 +37,11 @@ ${squares.join('\n')}
   transform-box: fill-box;
   transform-origin: center;
 }
-${[0, 1, 2, 3, 4].map((i) => `@keyframes hdPop${i} {
-  0%, ${4 + i * 3}% { opacity: 0.2; transform: scale(0.5); }
-  ${9 + i * 3}%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.2; transform: scale(0.5); }
+@keyframes hdPop {
+  0% { opacity: 0.2; transform: scale(0.5); }
+  100% { opacity: 1; transform: scale(1); }
 }
-.hs-${i} { animation: hdPop${i} 11s ease-in-out infinite; }`).join('\n')}
+${[0, 1, 2, 3, 4].map((i) => `.hs-${i} { animation: hdPop 0.4s ease-out ${fmt(0.1 + i * 0.08, 2)}s 1 both; }`).join('\n')}
 @media (prefers-reduced-motion: reduce) {
   .hd-sq { opacity: 1 !important; transform: none !important; }
 }
@@ -74,7 +73,6 @@ export async function renderProjectCard({ project, index, palette }) {
     boldText: `${name} ${numLabel}`,
   });
 
-  // Top-right 3x3 square motif
   const motif = [];
   const pattern = [
     [0, 1, 1],
@@ -89,7 +87,6 @@ export async function renderProjectCard({ project, index, palette }) {
     }
   }
 
-  // Tag pills
   let tagX = 166;
   const tagPills = tags.map((tag) => {
     const pillW = Math.max(48, Math.round(tag.length * 7.6 + 20));
@@ -106,11 +103,10 @@ export async function renderProjectCard({ project, index, palette }) {
     .map((line, i) => `<text x="32" y="${102 + i * 24}" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="400" fill="${palette.muted}">${escapeXml(line)}</text>`)
     .join('\n');
 
-  // Subtle repo square glyph
   const repoIcon = `<g transform="translate(32, 34)">
   <rect x="0" y="0" width="18" height="22" rx="3" fill="none" stroke="${palette.accent}" stroke-width="1.8"/>
   <rect x="4" y="5" width="10" height="3" rx="1" fill="${palette.accent}"/>
-  <rect x="4" y="11" width="6" height="3" rx="1" fill="${palette.squares[2]}"/>
+  <rect x="4" y="11" width="6" height="3" rx="1" fill="${palette.accentPurple}"/>
 </g>`;
 
   const body = `
@@ -121,7 +117,7 @@ ${buildCardShell({ width: CARD_W, height: CARD_H, palette })}
   <text x="62" y="70" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="${palette.muted}" letter-spacing="0.8">${numLabel}</text>
   ${descSvg}
   <line x1="32" y1="142" x2="${CARD_W - 32}" y2="142" stroke="${palette.border}" stroke-width="1"/>
-  <rect x="32" y="165" width="11" height="11" rx="3" fill="${palette.accent}"/>
+  <rect x="32" y="165" width="11" height="11" rx="3" fill="${index % 2 === 0 ? palette.accent : palette.accentPurple}"/>
   <text x="51" y="175" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="${palette.text}">${escapeXml(language)}</text>
   ${tagPills}
 </g>
@@ -130,16 +126,10 @@ ${buildCardShell({ width: CARD_W, height: CARD_H, palette })}
 </g>
 `;
 
-  const offset = index * 3;
   const motifCss = [];
   for (let i = 0; i < 9; i += 1) {
-    const sPct = (3 + offset + i * 1.4) % 45;
-    motifCss.push(`@keyframes pmIn${i} {
-  0%, ${fmt(sPct, 1)}% { opacity: 0.25; transform: scale(0.5); }
-  ${fmt(sPct + 4, 1)}%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.pm-${i} { animation: pmIn${i} 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }`);
+    const delay = fmt(0.25 + index * 0.14 + i * 0.055, 2);
+    motifCss.push(`.pm-${i} { animation: pmIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) ${delay}s 1 both; }`);
   }
 
   const css = `
@@ -148,12 +138,15 @@ ${buildCardShell({ width: CARD_W, height: CARD_H, palette })}
   transform-origin: center;
 }
 .proj-body {
-  animation: cardFade 11.5s ease-out infinite;
+  animation: cardFade 0.55s ease-out ${fmt(0.15 + index * 0.16, 2)}s 1 both;
 }
 @keyframes cardFade {
-  0%, ${fmt(2 + offset * 0.8, 1)}% { opacity: 0; transform: translateY(6px); }
-  ${fmt(10 + offset * 0.8, 1)}%, 88% { opacity: 1; transform: translateY(0px); }
-  94%, 100% { opacity: 0; transform: translateY(4px); }
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+@keyframes pmIn {
+  0% { opacity: 0.25; transform: scale(0.5); }
+  100% { opacity: 1; transform: scale(1); }
 }
 ${motifCss.join('\n')}
 @media (prefers-reduced-motion: reduce) {

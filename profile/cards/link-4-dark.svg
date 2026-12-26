@@ -21,31 +21,19 @@
   transform-origin: center;
 }
 .lk-body {
-  animation: lkFade 11s ease-out infinite;
+  animation: lkFade 0.5s ease-out 0.48s 1 both;
 }
 @keyframes lkFade {
-  0%, 9.2% { opacity: 0; transform: translateY(4px); }
-  16.2%, 88% { opacity: 1; transform: translateY(0px); }
-  94%, 100% { opacity: 0; transform: translateY(3px); }
+  0% { opacity: 0; transform: translateY(4px); }
+  100% { opacity: 1; transform: translateY(0px); }
 }
-@keyframes lkSq0 {
-  0%, 13% { opacity: 0.25; transform: scale(0.5); }
-  16.5%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
+@keyframes lkSq {
+  0% { opacity: 0.25; transform: scale(0.5); }
+  100% { opacity: 1; transform: scale(1); }
 }
-.lks-0 { animation: lkSq0 11s ease-in-out infinite; }
-@keyframes lkSq1 {
-  0%, 15.5% { opacity: 0.25; transform: scale(0.5); }
-  19%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.lks-1 { animation: lkSq1 11s ease-in-out infinite; }
-@keyframes lkSq2 {
-  0%, 18% { opacity: 0.25; transform: scale(0.5); }
-  21.5%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.lks-2 { animation: lkSq2 11s ease-in-out infinite; }
+.lks-0 { animation: lkSq 0.38s ease-out 0.66s 1 both; }
+.lks-1 { animation: lkSq 0.38s ease-out 0.73s 1 both; }
+.lks-2 { animation: lkSq 0.38s ease-out 0.8s 1 both; }
 @media (prefers-reduced-motion: reduce) {
   .lk-sq, .lk-body { opacity: 1 !important; transform: none !important; }
 }
@@ -57,15 +45,15 @@
 }
 ]]></style>
 
-<rect x="0.75" y="0.75" width="303.5" height="82.5" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="303.5" height="82.5" rx="14" fill="#0A0F1E" stroke="#1E2B4D" stroke-width="1.5"/>
 <g class="lk-body">
-  <rect x="19" y="18" width="48" height="48" rx="11" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-  <g transform="translate(31, 30) scale(1.0000)" fill="none" stroke="#FF5A5E" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke-width="1.8"/><path d="M3.5 6.5L12 12.7l8.5-6.2" stroke-width="1.8"/></g>
-  <text x="80" y="38" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700" fill="#FBF3EC">Email</text>
-  <text x="80" y="57" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="400" fill="#A98F8B">kgsarath02@gmail.com</text>
-  <rect class="lk-sq lks-0" x="257" y="38" width="8" height="8" rx="2" fill="#9A1218"/>
-<rect class="lk-sq lks-1" x="268" y="38" width="8" height="8" rx="2" fill="#E1141A"/>
-<rect class="lk-sq lks-2" x="279" y="38" width="8" height="8" rx="2" fill="#FF5A5E"/>
+  <rect x="19" y="18" width="48" height="48" rx="11" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+  <g transform="translate(31, 30) scale(1.0000)" fill="none" stroke="#A855F7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke-width="1.8"/><path d="M3.5 6.5L12 12.7l8.5-6.2" stroke-width="1.8"/></g>
+  <text x="80" y="38" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700" fill="#EAF6FF">Email</text>
+  <text x="80" y="57" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="400" fill="#8B9DC3">kgsarath02@gmail.com</text>
+  <rect class="lk-sq lks-0" x="257" y="38" width="8" height="8" rx="2" fill="#6D28D9"/>
+<rect class="lk-sq lks-1" x="268" y="38" width="8" height="8" rx="2" fill="#A855F7"/>
+<rect class="lk-sq lks-2" x="279" y="38" width="8" height="8" rx="2" fill="#00F0FF"/>
 </g>
 
 </svg>

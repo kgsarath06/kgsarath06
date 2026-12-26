@@ -21,67 +21,25 @@
   transform-origin: center;
 }
 .proj-body {
-  animation: cardFade 11.5s ease-out infinite;
+  animation: cardFade 0.55s ease-out 0.15s 1 both;
 }
 @keyframes cardFade {
-  0%, 2% { opacity: 0; transform: translateY(6px); }
-  10%, 88% { opacity: 1; transform: translateY(0px); }
-  94%, 100% { opacity: 0; transform: translateY(4px); }
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0px); }
 }
-@keyframes pmIn0 {
-  0%, 3% { opacity: 0.25; transform: scale(0.5); }
-  7%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
+@keyframes pmIn {
+  0% { opacity: 0.25; transform: scale(0.5); }
+  100% { opacity: 1; transform: scale(1); }
 }
-.pm-0 { animation: pmIn0 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes pmIn1 {
-  0%, 4.4% { opacity: 0.25; transform: scale(0.5); }
-  8.4%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.pm-1 { animation: pmIn1 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes pmIn2 {
-  0%, 5.8% { opacity: 0.25; transform: scale(0.5); }
-  9.8%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.pm-2 { animation: pmIn2 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes pmIn3 {
-  0%, 7.2% { opacity: 0.25; transform: scale(0.5); }
-  11.2%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.pm-3 { animation: pmIn3 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes pmIn4 {
-  0%, 8.6% { opacity: 0.25; transform: scale(0.5); }
-  12.6%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.pm-4 { animation: pmIn4 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes pmIn5 {
-  0%, 10% { opacity: 0.25; transform: scale(0.5); }
-  14%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.pm-5 { animation: pmIn5 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes pmIn6 {
-  0%, 11.4% { opacity: 0.25; transform: scale(0.5); }
-  15.4%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.pm-6 { animation: pmIn6 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes pmIn7 {
-  0%, 12.8% { opacity: 0.25; transform: scale(0.5); }
-  16.8%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.pm-7 { animation: pmIn7 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes pmIn8 {
-  0%, 14.2% { opacity: 0.25; transform: scale(0.5); }
-  18.2%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.pm-8 { animation: pmIn8 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.pm-0 { animation: pmIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.25s 1 both; }
+.pm-1 { animation: pmIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.3s 1 both; }
+.pm-2 { animation: pmIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.36s 1 both; }
+.pm-3 { animation: pmIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.42s 1 both; }
+.pm-4 { animation: pmIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.47s 1 both; }
+.pm-5 { animation: pmIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.53s 1 both; }
+.pm-6 { animation: pmIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.58s 1 both; }
+.pm-7 { animation: pmIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.64s 1 both; }
+.pm-8 { animation: pmIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.69s 1 both; }
 @media (prefers-reduced-motion: reduce) {
   .pm-sq, .proj-body { opacity: 1 !important; transform: none !important; }
 }
@@ -93,43 +51,43 @@
 }
 ]]></style>
 
-<rect x="0.75" y="0.75" width="628.5" height="214.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="628.5" height="214.5" rx="16" fill="#0A0F1E" stroke="#1E2B4D" stroke-width="1.5"/>
 <g class="proj-body">
   <g transform="translate(32, 34)">
-  <rect x="0" y="0" width="18" height="22" rx="3" fill="none" stroke="#FF5A5E" stroke-width="1.8"/>
-  <rect x="4" y="5" width="10" height="3" rx="1" fill="#FF5A5E"/>
-  <rect x="4" y="11" width="6" height="3" rx="1" fill="#9A1218"/>
+  <rect x="0" y="0" width="18" height="22" rx="3" fill="none" stroke="#00F0FF" stroke-width="1.8"/>
+  <rect x="4" y="5" width="10" height="3" rx="1" fill="#00F0FF"/>
+  <rect x="4" y="11" width="6" height="3" rx="1" fill="#A855F7"/>
 </g>
-  <text x="62" y="52" font-family="'JetBrains Mono', monospace" font-size="18.5" font-weight="700" fill="#FBF3EC">EYVA-AI</text>
-  <text x="62" y="70" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#A98F8B" letter-spacing="0.8">01</text>
-  <text x="32" y="102" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="400" fill="#A98F8B">EYVA - Evolving Your Virtual Assistant. A Python-based</text>
-<text x="32" y="126" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="400" fill="#A98F8B">personal AI voice assistant.</text>
-  <line x1="32" y1="142" x2="598" y2="142" stroke="#2E1A1C" stroke-width="1"/>
-  <rect x="32" y="165" width="11" height="11" rx="3" fill="#FF5A5E"/>
-  <text x="51" y="175" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">Python</text>
+  <text x="62" y="52" font-family="'JetBrains Mono', monospace" font-size="18.5" font-weight="700" fill="#EAF6FF">EYVA-AI</text>
+  <text x="62" y="70" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#8B9DC3" letter-spacing="0.8">01</text>
+  <text x="32" y="102" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="400" fill="#8B9DC3">EYVA - Evolving Your Virtual Assistant. A Python-based</text>
+<text x="32" y="126" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="400" fill="#8B9DC3">personal AI voice assistant.</text>
+  <line x1="32" y1="142" x2="598" y2="142" stroke="#1E2B4D" stroke-width="1"/>
+  <rect x="32" y="165" width="11" height="11" rx="3" fill="#00F0FF"/>
+  <text x="51" y="175" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">Python</text>
   <g transform="translate(166, 158)">
-  <rect width="96" height="26" rx="6" fill="#221112" stroke="#2E1A1C" stroke-width="1"/>
-  <text x="48" y="17" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="400" fill="#A98F8B">gemini-api</text>
+  <rect width="96" height="26" rx="6" fill="#161E38" stroke="#1E2B4D" stroke-width="1"/>
+  <text x="48" y="17" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="400" fill="#8B9DC3">gemini-api</text>
 </g>
 <g transform="translate(270, 158)">
-  <rect width="73" height="26" rx="6" fill="#221112" stroke="#2E1A1C" stroke-width="1"/>
-  <text x="36.5" y="17" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="400" fill="#A98F8B">pyside6</text>
+  <rect width="73" height="26" rx="6" fill="#161E38" stroke="#1E2B4D" stroke-width="1"/>
+  <text x="36.5" y="17" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="400" fill="#8B9DC3">pyside6</text>
 </g>
 <g transform="translate(351, 158)">
-  <rect width="81" height="26" rx="6" fill="#221112" stroke="#2E1A1C" stroke-width="1"/>
-  <text x="40.5" y="17" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="400" fill="#A98F8B">voice-ai</text>
+  <rect width="81" height="26" rx="6" fill="#161E38" stroke="#1E2B4D" stroke-width="1"/>
+  <text x="40.5" y="17" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="400" fill="#8B9DC3">voice-ai</text>
 </g>
 </g>
 <g id="motif">
-  <rect class="pm-sq pm-0" x="562" y="26" width="10" height="10" rx="2.5" fill="#24100F"/>
-  <rect class="pm-sq pm-1" x="575" y="26" width="10" height="10" rx="2.5" fill="#5A0D12"/>
-  <rect class="pm-sq pm-2" x="588" y="26" width="10" height="10" rx="2.5" fill="#5A0D12"/>
-  <rect class="pm-sq pm-3" x="562" y="39" width="10" height="10" rx="2.5" fill="#5A0D12"/>
-  <rect class="pm-sq pm-4" x="575" y="39" width="10" height="10" rx="2.5" fill="#9A1218"/>
-  <rect class="pm-sq pm-5" x="588" y="39" width="10" height="10" rx="2.5" fill="#E1141A"/>
-  <rect class="pm-sq pm-6" x="562" y="52" width="10" height="10" rx="2.5" fill="#24100F"/>
-  <rect class="pm-sq pm-7" x="575" y="52" width="10" height="10" rx="2.5" fill="#E1141A"/>
-  <rect class="pm-sq pm-8" x="588" y="52" width="10" height="10" rx="2.5" fill="#FF5A5E"/>
+  <rect class="pm-sq pm-0" x="562" y="26" width="10" height="10" rx="2.5" fill="#131C35"/>
+  <rect class="pm-sq pm-1" x="575" y="26" width="10" height="10" rx="2.5" fill="#2D1B69"/>
+  <rect class="pm-sq pm-2" x="588" y="26" width="10" height="10" rx="2.5" fill="#2D1B69"/>
+  <rect class="pm-sq pm-3" x="562" y="39" width="10" height="10" rx="2.5" fill="#2D1B69"/>
+  <rect class="pm-sq pm-4" x="575" y="39" width="10" height="10" rx="2.5" fill="#6D28D9"/>
+  <rect class="pm-sq pm-5" x="588" y="39" width="10" height="10" rx="2.5" fill="#A855F7"/>
+  <rect class="pm-sq pm-6" x="562" y="52" width="10" height="10" rx="2.5" fill="#131C35"/>
+  <rect class="pm-sq pm-7" x="575" y="52" width="10" height="10" rx="2.5" fill="#A855F7"/>
+  <rect class="pm-sq pm-8" x="588" y="52" width="10" height="10" rx="2.5" fill="#00F0FF"/>
 </g>
 
 </svg>

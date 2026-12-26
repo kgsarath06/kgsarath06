@@ -20,90 +20,23 @@
   transform-box: fill-box;
   transform-origin: center;
 }
-@keyframes flipTile0 {
-  0%, 3% { opacity: 0; transform: scaleX(0.06); }
-  5.6% { opacity: 1; transform: scaleX(1.05); }
-  7.4%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
+@keyframes flipTile {
+  0% { opacity: 0; transform: scaleX(0.06); }
+  58% { opacity: 1; transform: scaleX(1.05); }
+  100% { opacity: 1; transform: scaleX(1); }
 }
-.ti-0 { animation: flipTile0 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile1 {
-  0%, 4.7% { opacity: 0; transform: scaleX(0.06); }
-  7.3% { opacity: 1; transform: scaleX(1.05); }
-  9.1%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-1 { animation: flipTile1 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile2 {
-  0%, 6.3% { opacity: 0; transform: scaleX(0.06); }
-  8.9% { opacity: 1; transform: scaleX(1.05); }
-  10.7%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-2 { animation: flipTile2 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile3 {
-  0%, 7.9% { opacity: 0; transform: scaleX(0.06); }
-  10.5% { opacity: 1; transform: scaleX(1.05); }
-  12.3%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-3 { animation: flipTile3 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile4 {
-  0%, 9.6% { opacity: 0; transform: scaleX(0.06); }
-  12.2% { opacity: 1; transform: scaleX(1.05); }
-  14%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-4 { animation: flipTile4 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile5 {
-  0%, 11.3% { opacity: 0; transform: scaleX(0.06); }
-  13.8% { opacity: 1; transform: scaleX(1.05); }
-  15.7%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-5 { animation: flipTile5 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile6 {
-  0%, 12.9% { opacity: 0; transform: scaleX(0.06); }
-  15.5% { opacity: 1; transform: scaleX(1.05); }
-  17.3%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-6 { animation: flipTile6 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile7 {
-  0%, 14.5% { opacity: 0; transform: scaleX(0.06); }
-  17.1% { opacity: 1; transform: scaleX(1.05); }
-  18.9%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-7 { animation: flipTile7 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile8 {
-  0%, 16.2% { opacity: 0; transform: scaleX(0.06); }
-  18.8% { opacity: 1; transform: scaleX(1.05); }
-  20.6%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-8 { animation: flipTile8 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile9 {
-  0%, 17.9% { opacity: 0; transform: scaleX(0.06); }
-  20.5% { opacity: 1; transform: scaleX(1.05); }
-  22.3%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-9 { animation: flipTile9 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile10 {
-  0%, 19.5% { opacity: 0; transform: scaleX(0.06); }
-  22.1% { opacity: 1; transform: scaleX(1.05); }
-  23.9%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-10 { animation: flipTile10 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes flipTile11 {
-  0%, 21.1% { opacity: 0; transform: scaleX(0.06); }
-  23.8% { opacity: 1; transform: scaleX(1.05); }
-  25.5%, 88% { opacity: 1; transform: scaleX(1); }
-  94%, 100% { opacity: 0; transform: scaleX(0.06); }
-}
-.ti-11 { animation: flipTile11 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.ti-0 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.12s 1 both; }
+.ti-1 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.21s 1 both; }
+.ti-2 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.3s 1 both; }
+.ti-3 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.39s 1 both; }
+.ti-4 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.48s 1 both; }
+.ti-5 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.57s 1 both; }
+.ti-6 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.66s 1 both; }
+.ti-7 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.75s 1 both; }
+.ti-8 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.84s 1 both; }
+.ti-9 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.93s 1 both; }
+.ti-10 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 1.02s 1 both; }
+.ti-11 { animation: flipTile 0.48s cubic-bezier(0.22, 1, 0.36, 1) 1.11s 1 both; }
 @media (prefers-reduced-motion: reduce) {
   .tile-inner { opacity: 1 !important; transform: none !important; }
 }
@@ -115,109 +48,109 @@
 }
 ]]></style>
 
-<rect x="0.75" y="0.75" width="1278.5" height="402.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="1278.5" height="402.5" rx="16" fill="#0A0F1E" stroke="#1E2B4D" stroke-width="1.5"/>
 <g>
-  <rect x="36" y="28" width="12" height="12" rx="3" fill="#FF5A5E"/>
-  <rect x="52" y="28" width="12" height="12" rx="3" fill="#E1141A"/>
-  <rect x="68" y="28" width="12" height="12" rx="3" fill="#9A1218"/>
-  <text x="94" y="39" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#FBF3EC" letter-spacing="0.8">STACK</text>
-  <text x="1244" y="39" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#A98F8B" letter-spacing="0.6">12 TOOLS</text>
-  <line x1="36" y1="60" x2="1244" y2="60" stroke="#2E1A1C" stroke-width="1"/>
+  <rect x="36" y="28" width="12" height="12" rx="3" fill="#00F0FF"/>
+  <rect x="52" y="28" width="12" height="12" rx="3" fill="#A855F7"/>
+  <rect x="68" y="28" width="12" height="12" rx="3" fill="#6D28D9"/>
+  <text x="94" y="39" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#EAF6FF" letter-spacing="0.8">STACK</text>
+  <text x="1244" y="39" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#8B9DC3" letter-spacing="0.6">12 TOOLS</text>
+  <line x1="36" y1="60" x2="1244" y2="60" stroke="#1E2B4D" stroke-width="1"/>
 </g>
 <g transform="translate(36, 82)">
   <g class="tile-inner ti-0">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#5A0D12"/>
-    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#FF5A5E"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">Python</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#2D1B69"/>
+    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#00F0FF"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">Python</text>
   </g>
 </g>
 <g transform="translate(189, 82)">
   <g class="tile-inner ti-1">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#9A1218"/>
-    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M16.5921 9.1962s-.354-3.298-3.627-3.39c-3.2741-.09-4.9552 2.474-4.9552 6.14 0 3.6651 1.858 6.5972 5.0451 6.5972 3.184 0 3.5381-3.665 3.5381-3.665l6.1041.365s.36 3.31-2.196 5.836c-2.552 2.5241-5.6901 2.9371-7.8762 2.9201-2.19-.017-5.2261.034-8.1602-2.97-2.938-3.0101-3.436-5.9302-3.436-8.8002 0-2.8701.556-6.6702 4.047-9.5502C7.444.72 9.849 0 12.254 0c10.0422 0 10.7172 9.2602 10.7172 9.2602z" fill="#FBF3EC"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">C</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#6D28D9"/>
+    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M16.5921 9.1962s-.354-3.298-3.627-3.39c-3.2741-.09-4.9552 2.474-4.9552 6.14 0 3.6651 1.858 6.5972 5.0451 6.5972 3.184 0 3.5381-3.665 3.5381-3.665l6.1041.365s.36 3.31-2.196 5.836c-2.552 2.5241-5.6901 2.9371-7.8762 2.9201-2.19-.017-5.2261.034-8.1602-2.97-2.938-3.0101-3.436-5.9302-3.436-8.8002 0-2.8701.556-6.6702 4.047-9.5502C7.444.72 9.849 0 12.254 0c10.0422 0 10.7172 9.2602 10.7172 9.2602z" fill="#A855F7"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">C</text>
   </g>
 </g>
 <g transform="translate(342, 82)">
   <g class="tile-inner ti-2">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#E1141A"/>
-    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z" fill="#FBF3EC"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">C++</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#A855F7"/>
+    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z" fill="#EAF6FF"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">C++</text>
   </g>
 </g>
 <g transform="translate(495, 82)">
   <g class="tile-inner ti-3">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#FF5A5E"/>
-    <g transform="translate(46.5, 28) scale(1.8333)" fill="none" stroke="#FF5A5E" stroke-linecap="round" stroke-linejoin="round"><path d="M11.2 8.5a4.5 4.5 0 1 0 0 7" stroke-width="2"/><path d="M15.2 7.5l-1 9M18.6 7.5l-1 9M13.2 10.4h6.6M12.8 13.6h6.6" stroke-width="1.6"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">C#</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#00F0FF"/>
+    <g transform="translate(46.5, 28) scale(1.8333)" fill="none" stroke="#00F0FF" stroke-linecap="round" stroke-linejoin="round"><path d="M11.2 8.5a4.5 4.5 0 1 0 0 7" stroke-width="2"/><path d="M15.2 7.5l-1 9M18.6 7.5l-1 9M13.2 10.4h6.6M12.8 13.6h6.6" stroke-width="1.6"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">C#</text>
   </g>
 </g>
 <g transform="translate(648, 82)">
   <g class="tile-inner ti-4">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#5A0D12"/>
-    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M21.693 3.162H3.33L0 6.49v14.348h20.671L24 17.51V3.162zM12.785 18.4l-1.562.728-1.35-2.217c-.196.057-.499.09-.924.09-1.579 0-2.683-.425-3.305-1.276-.622-.85-.932-2.2-.932-4.033 0-1.84.319-3.206.949-4.098.63-.892 1.726-1.341 3.288-1.341 1.562 0 2.658.441 3.28 1.333.63.883.94 2.25.94 4.098 0 1.219-.13 2.2-.384 2.945-.261.752-.679 1.325-1.268 1.718zm4.736-1.587c-.858 0-1.447-.196-1.766-.59-.32-.392-.483-1.136-.483-2.232v-3.534H14.11V9.051h1.162V6.843h1.644V9.05h2.094v1.415h-2.094v3.346c0 .622.05 1.03.14 1.227.09.204.326.303.695.303l1.243-.05.073 1.326c-.67.13-1.186.196-1.546.196zm-8.58-9.08c-.95 0-1.604.311-1.963.94-.352.63-.532 1.629-.532 3.011 0 1.374.172 2.364.515 2.953.344.589 1.006.892 1.98.892.973 0 1.628-.295 1.971-.876.335-.58.507-1.57.507-2.953 0-1.39-.172-2.396-.523-3.026-.352-.63-1.006-.94-1.955-.94Z" fill="#FBF3EC"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">Qt</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#2D1B69"/>
+    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M21.693 3.162H3.33L0 6.49v14.348h20.671L24 17.51V3.162zM12.785 18.4l-1.562.728-1.35-2.217c-.196.057-.499.09-.924.09-1.579 0-2.683-.425-3.305-1.276-.622-.85-.932-2.2-.932-4.033 0-1.84.319-3.206.949-4.098.63-.892 1.726-1.341 3.288-1.341 1.562 0 2.658.441 3.28 1.333.63.883.94 2.25.94 4.098 0 1.219-.13 2.2-.384 2.945-.261.752-.679 1.325-1.268 1.718zm4.736-1.587c-.858 0-1.447-.196-1.766-.59-.32-.392-.483-1.136-.483-2.232v-3.534H14.11V9.051h1.162V6.843h1.644V9.05h2.094v1.415h-2.094v3.346c0 .622.05 1.03.14 1.227.09.204.326.303.695.303l1.243-.05.073 1.326c-.67.13-1.186.196-1.546.196zm-8.58-9.08c-.95 0-1.604.311-1.963.94-.352.63-.532 1.629-.532 3.011 0 1.374.172 2.364.515 2.953.344.589 1.006.892 1.98.892.973 0 1.628-.295 1.971-.876.335-.58.507-1.57.507-2.953 0-1.39-.172-2.396-.523-3.026-.352-.63-1.006-.94-1.955-.94Z" fill="#A855F7"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">Qt</text>
   </g>
 </g>
 <g transform="translate(801, 82)">
   <g class="tile-inner ti-5">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#9A1218"/>
-    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81" fill="#FBF3EC"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">Google Gemini</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#6D28D9"/>
+    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81" fill="#EAF6FF"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">Google Gemini</text>
   </g>
 </g>
 <g transform="translate(954, 82)">
   <g class="tile-inner ti-6">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#E1141A"/>
-    <g transform="translate(46.5, 28) scale(1.8333)" fill="none" stroke="#FF5A5E" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 3.5l4 1.9v13.2l-4 1.9L4.5 9.2 6.8 7.5l9.7 7.1V3.5z" stroke-width="1.7"/><path d="M16.5 3.5L4.5 14.8l2.3 1.7L16.5 9.4" stroke-width="1.7"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">VS Code</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#A855F7"/>
+    <g transform="translate(46.5, 28) scale(1.8333)" fill="none" stroke="#00F0FF" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 3.5l4 1.9v13.2l-4 1.9L4.5 9.2 6.8 7.5l9.7 7.1V3.5z" stroke-width="1.7"/><path d="M16.5 3.5L4.5 14.8l2.3 1.7L16.5 9.4" stroke-width="1.7"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">VS Code</text>
   </g>
 </g>
 <g transform="translate(1107, 82)">
   <g class="tile-inner ti-7">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#FF5A5E"/>
-    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#FBF3EC"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">Git</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#00F0FF"/>
+    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#A855F7"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">Git</text>
   </g>
 </g>
 <g transform="translate(36, 235)">
   <g class="tile-inner ti-8">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#5A0D12"/>
-    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#FBF3EC"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">GitHub</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#2D1B69"/>
+    <g transform="translate(46.5, 28) scale(1.8333)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#EAF6FF"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">GitHub</text>
   </g>
 </g>
 <g transform="translate(189, 235)">
   <g class="tile-inner ti-9">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#9A1218"/>
-    <g transform="translate(46.5, 28) scale(1.8333)" fill="none" stroke="#FF5A5E" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3.2" stroke-width="1.8"/><path d="M7.5 16V8h2.6a2.3 2.3 0 0 1 0 4.6H7.5" stroke-width="1.7"/><path d="M16.5 11.4c-.5-.6-1.2-.8-2-.7-.8.1-1.3.6-1.3 1.2 0 1.4 3.4 1 3.4 2.7 0 .8-.8 1.5-2 1.5-.9 0-1.6-.3-2-.9" stroke-width="1.6"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">Photoshop</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#6D28D9"/>
+    <g transform="translate(46.5, 28) scale(1.8333)" fill="none" stroke="#00F0FF" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3.2" stroke-width="1.8"/><path d="M7.5 16V8h2.6a2.3 2.3 0 0 1 0 4.6H7.5" stroke-width="1.7"/><path d="M16.5 11.4c-.5-.6-1.2-.8-2-.7-.8.1-1.3.6-1.3 1.2 0 1.4 3.4 1 3.4 2.7 0 .8-.8 1.5-2 1.5-.9 0-1.6-.3-2-.9" stroke-width="1.6"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">Photoshop</text>
   </g>
 </g>
 <g transform="translate(342, 235)">
   <g class="tile-inner ti-10">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#E1141A"/>
-    <g transform="translate(46.5, 28) scale(1.8333)" fill="none" stroke="#FBF3EC" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3.2" stroke-width="1.8"/><path d="M7.5 16V8h2.6a2.3 2.3 0 0 1 0 4.6H7.5" stroke-width="1.7"/><path d="M14.2 16v-5.2M14.2 12.6c.5-1.1 1.4-1.7 2.6-1.7" stroke-width="1.7"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">Premiere Pro</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#A855F7"/>
+    <g transform="translate(46.5, 28) scale(1.8333)" fill="none" stroke="#A855F7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3.2" stroke-width="1.8"/><path d="M7.5 16V8h2.6a2.3 2.3 0 0 1 0 4.6H7.5" stroke-width="1.7"/><path d="M14.2 16v-5.2M14.2 12.6c.5-1.1 1.4-1.7 2.6-1.7" stroke-width="1.7"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">Premiere Pro</text>
   </g>
 </g>
 <g transform="translate(495, 235)">
   <g class="tile-inner ti-11">
-    <rect width="137" height="137" rx="12" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#FF5A5E"/>
-    <g transform="translate(46.5, 28) scale(1.8333)" fill="none" stroke="#FBF3EC" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" stroke-width="1.8"/><path d="M15.3 9.2a4.3 4.3 0 1 0 .2 5.4" stroke-width="1.9"/></g>
-    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#FBF3EC">Canva</text>
+    <rect width="137" height="137" rx="12" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+    <rect x="119" y="12" width="6" height="6" rx="1.5" fill="#00F0FF"/>
+    <g transform="translate(46.5, 28) scale(1.8333)" fill="none" stroke="#EAF6FF" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" stroke-width="1.8"/><path d="M15.3 9.2a4.3 4.3 0 1 0 .2 5.4" stroke-width="1.9"/></g>
+    <text x="68.5" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#EAF6FF">Canva</text>
   </g>
 </g>
 

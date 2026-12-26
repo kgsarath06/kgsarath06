@@ -42,7 +42,7 @@ const GLYPHS = {
   ' ': ['.....', '.....', '.....', '.....', '.....', '.....', '.....'],
 };
 
-export function renderNameBitmap(rawName, gridCols = 49, gridRows = 11) {
+export function renderNameBitmap(rawName, gridCols = 49, gridRows = 11, charGap = null) {
   const cleaned = String(rawName ?? 'DEV')
     .toUpperCase()
     .replace(/[^A-Z0-9\-_.+ ]/g, '')
@@ -52,7 +52,7 @@ export function renderNameBitmap(rawName, gridCols = 49, gridRows = 11) {
   const chars = [...cleaned];
   const glyphWidth = 5;
   const glyphHeight = 7;
-  const gap = 1;
+  const gap = Number.isInteger(charGap) ? charGap : (chars.length <= 3 ? 2 : 1);
   const textWidth = chars.length * glyphWidth + Math.max(0, chars.length - 1) * gap;
 
   const offsetX = Math.max(0, Math.floor((gridCols - textWidth) / 2));

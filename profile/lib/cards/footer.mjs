@@ -39,13 +39,8 @@ export async function renderFooterCard({ palette }) {
   }
 
   for (let g = 0; g < 25; g += 1) {
-    const sPct = 6 + g * 1.15;
-    barCss.push(`@keyframes fbIn${g} {
-  0%, ${fmt(sPct, 1)}% { opacity: 0; transform: scale(0.45); }
-  ${fmt(sPct + 2, 1)}%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0; transform: scale(0.45); }
-}
-.fb-${g} { animation: fbIn${g} 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }`);
+    const delay = fmt(0.15 + g * 0.065, 2);
+    barCss.push(`.fb-${g} { animation: fbIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) ${delay}s 1 both; }`);
   }
 
   const body = `
@@ -70,12 +65,15 @@ ${buildCardShell({ width: WIDTH, height: HEIGHT, palette })}
   transform-origin: center;
 }
 .done-row, .pct-label {
-  animation: doneShow 12s ease-out infinite;
+  animation: doneShow 0.45s ease-out 1.85s 1 both;
 }
 @keyframes doneShow {
-  0%, 35% { opacity: 0; transform: translateY(4px); }
-  41%, 88% { opacity: 1; transform: translateY(0px); }
-  94%, 100% { opacity: 0; transform: translateY(3px); }
+  0% { opacity: 0; transform: translateY(4px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+@keyframes fbIn {
+  0% { opacity: 0; transform: scale(0.45); }
+  100% { opacity: 1; transform: scale(1); }
 }
 ${barCss.join('\n')}
 @media (prefers-reduced-motion: reduce) {

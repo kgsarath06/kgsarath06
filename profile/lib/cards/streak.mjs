@@ -41,7 +41,6 @@ export async function renderStreakCard({ data, palette }) {
     boldText: boldChars,
   });
 
-  // Left: Full-year contribution graph
   const sq = 12.2;
   const pitch = 15.2;
   const graphX = 38;
@@ -87,46 +86,30 @@ export async function renderStreakCard({ data, palette }) {
       if (longestMap.has(day.date)) {
         const idx = longestMap.get(day.date);
         const sBucket = Math.min(19, Math.floor((idx / longestLen) * 19.99));
-        // Resting state shows crisp accent border highlighting the longest streak
-        const highlightFill = palette.isDark ? '#FF5A5E' : '#E1141A';
-        const ringColor = palette.isDark ? '#FBF3EC' : '#1E0B0C';
+        const highlightFill = palette.accent;
+        const ringColor = palette.isDark ? '#EAF6FF' : '#0B132B';
         streakOverlays.push(`<rect class="st-sq st-${sBucket}" x="${fmt(x - 0.5)}" y="${fmt(y - 0.5)}" width="${fmt(sq + 1)}" height="${fmt(sq + 1)}" rx="3" fill="${highlightFill}" stroke="${ringColor}" stroke-width="1"/>`);
       }
     });
   });
 
-  // Base graph ripple (0..22%)
   const calCss = [];
   for (let c = 0; c <= 12; c += 1) {
-    const sPct = 2 + c * 1.1;
-    calCss.push(`@keyframes calIn${c} {
-  0%, ${fmt(sPct, 1)}% { opacity: 0; transform: scale(0.4); }
-  ${fmt(sPct + 4, 1)}%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0; transform: scale(0.4); }
-}
-.cc-${c} { animation: calIn${c} 13s cubic-bezier(0.22, 1, 0.36, 1) infinite; }`);
+    const delay = fmt(0.08 + c * 0.075, 2);
+    calCss.push(`.cc-${c} { animation: calIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) ${delay}s 1 both; }`);
   }
 
-  // Longest streak lights up day by day (20%..44%)
   const stCss = [];
   for (let s = 0; s < 20; s += 1) {
-    const sPct = 20 + s * 1.15;
-    stCss.push(`@keyframes stIn${s} {
-  0%, ${fmt(sPct, 1)}% { opacity: 0; transform: scale(0.35); }
-  ${fmt(sPct + 2.2, 1)}% { opacity: 1; transform: scale(1.22); }
-  ${fmt(sPct + 4.4, 1)}%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0; transform: scale(0.35); }
-}
-.st-${s} { animation: stIn${s} 13s cubic-bezier(0.22, 1, 0.36, 1) infinite; }`);
+    const delay = fmt(1.25 + s * 0.07, 2);
+    stCss.push(`.st-${s} { animation: stIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) ${delay}s 1 both; }`);
   }
 
-  // Legend below graph
   const legY = graphY + 7 * pitch + 20;
   const legendSwatches = palette.squares
     .map((c, i) => `<rect x="${graphX + 548 + i * 16}" y="${legY - 10}" width="11" height="11" rx="2.5" fill="${c}"/>`)
     .join('\n');
 
-  // Right: 3 metric panels
   const divX = 876;
   const metricsX = 908;
 
@@ -134,7 +117,7 @@ export async function renderStreakCard({ data, palette }) {
 ${buildCardShell({ width: WIDTH, height: HEIGHT, palette })}
 <g>
   <rect x="36" y="26" width="12" height="12" rx="3" fill="${palette.accent}"/>
-  <rect x="52" y="26" width="12" height="12" rx="3" fill="${palette.squares[3]}"/>
+  <rect x="52" y="26" width="12" height="12" rx="3" fill="${palette.accentPurple}"/>
   <text x="78" y="37" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="${palette.text}" letter-spacing="0.8">CONTRIBUTION STREAK</text>
   ${isSample ? sampleBadge(WIDTH - 134, 21, palette) : `<text x="${WIDTH - 36}" y="37" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="400" fill="${palette.muted}">last 12 months</text>`}
   <line x1="36" y1="56" x2="${WIDTH - 36}" y2="56" stroke="${palette.border}" stroke-width="1"/>
@@ -161,7 +144,7 @@ ${buildCardShell({ width: WIDTH, height: HEIGHT, palette })}
 
   <line x1="${metricsX}" y1="138" x2="1244" y2="138" stroke="${palette.border}" stroke-width="1"/>
   <text x="${metricsX}" y="160" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="${palette.muted}" letter-spacing="0.8">CURRENT STREAK</text>
-  <text x="${metricsX}" y="186" font-family="'JetBrains Mono', monospace" font-size="20" font-weight="700" fill="${palette.text}">${escapeXml(currentText)}</text>
+  <text x="${metricsX}" y="186" font-family="'JetBrains Mono', monospace" font-size="20" font-weight="700" fill="${palette.accentPurple}">${escapeXml(currentText)}</text>
   <text x="${metricsX}" y="203" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="400" fill="${palette.muted}">${escapeXml(currentRange)}</text>
 
   <line x1="${metricsX}" y1="215" x2="1244" y2="215" stroke="${palette.border}" stroke-width="1"/>
@@ -178,12 +161,20 @@ ${buildCardShell({ width: WIDTH, height: HEIGHT, palette })}
   transform-origin: center;
 }
 .stat-col {
-  animation: statFade 13s ease-out infinite;
+  animation: statFade 0.55s ease-out 0.8s 1 both;
 }
 @keyframes statFade {
-  0%, 16% { opacity: 0; transform: translateX(8px); }
-  26%, 88% { opacity: 1; transform: translateX(0px); }
-  94%, 100% { opacity: 0; transform: translateX(6px); }
+  0% { opacity: 0; transform: translateX(8px); }
+  100% { opacity: 1; transform: translateX(0px); }
+}
+@keyframes calIn {
+  0% { opacity: 0; transform: scale(0.4); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes stIn {
+  0% { opacity: 0; transform: scale(0.35); }
+  55% { opacity: 1; transform: scale(1.22); }
+  100% { opacity: 1; transform: scale(1); }
 }
 ${calCss.join('\n')}
 ${stCss.join('\n')}

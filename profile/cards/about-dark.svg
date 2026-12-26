@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 324" width="1280" height="324" role="img" aria-label="About SARATH - Git Log">
-<title>About SARATH - Git Log</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 324" width="1280" height="324" role="img" aria-label="About SR - Git Log">
+<title>About SR - Git Log</title>
 <style><![CDATA[
 @font-face {
   font-family: 'JetBrains Mono';
@@ -17,41 +17,24 @@
 }
 
 .branch-line {
-  animation: drawBranch 11.5s ease-in-out infinite;
+  animation: drawBranch 1.3s ease-out 0.15s 1 both;
 }
 @keyframes drawBranch {
-  0%, 4% { stroke-dashoffset: 162; opacity: 0.25; }
-  30%, 88% { stroke-dashoffset: 0; opacity: 1; }
-  95%, 100% { stroke-dashoffset: 162; opacity: 0; }
+  0% { stroke-dashoffset: 162; opacity: 0.25; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
 }
 .log-row {
   transform-box: fill-box;
   transform-origin: left center;
 }
-@keyframes rowIn0 {
-  0%, 5% { opacity: 0; transform: translateX(-10px); }
-  11%, 88% { opacity: 1; transform: translateX(0px); }
-  95%, 100% { opacity: 0; transform: translateX(-6px); }
+@keyframes rowIn {
+  0% { opacity: 0; transform: translateX(-10px); }
+  100% { opacity: 1; transform: translateX(0px); }
 }
-.row-0 { animation: rowIn0 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes rowIn1 {
-  0%, 12% { opacity: 0; transform: translateX(-10px); }
-  18%, 88% { opacity: 1; transform: translateX(0px); }
-  95%, 100% { opacity: 0; transform: translateX(-6px); }
-}
-.row-1 { animation: rowIn1 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes rowIn2 {
-  0%, 19% { opacity: 0; transform: translateX(-10px); }
-  25%, 88% { opacity: 1; transform: translateX(0px); }
-  95%, 100% { opacity: 0; transform: translateX(-6px); }
-}
-.row-2 { animation: rowIn2 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-@keyframes rowIn3 {
-  0%, 26% { opacity: 0; transform: translateX(-10px); }
-  32%, 88% { opacity: 1; transform: translateX(0px); }
-  95%, 100% { opacity: 0; transform: translateX(-6px); }
-}
-.row-3 { animation: rowIn3 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.row-0 { animation: rowIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.2s 1 both; }
+.row-1 { animation: rowIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.48s 1 both; }
+.row-2 { animation: rowIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.76s 1 both; }
+.row-3 { animation: rowIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) 1.04s 1 both; }
 @media (prefers-reduced-motion: reduce) {
   .branch-line { stroke-dashoffset: 0 !important; opacity: 1 !important; }
   .log-row { opacity: 1 !important; transform: none !important; }
@@ -64,49 +47,49 @@
 }
 ]]></style>
 
-<rect x="0.75" y="0.75" width="1278.5" height="322.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="1278.5" height="322.5" rx="16" fill="#0A0F1E" stroke="#1E2B4D" stroke-width="1.5"/>
 <g>
-  <rect x="36" y="28" width="12" height="12" rx="3" fill="#FF5A5E"/>
-  <rect x="52" y="28" width="12" height="12" rx="3" fill="#9A1218"/>
-  <rect x="68" y="28" width="12" height="12" rx="3" fill="#5A0D12"/>
-  <text x="94" y="39" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#FBF3EC">$ git log --graph --oneline</text>
-  <text x="1244" y="39" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#A98F8B" letter-spacing="1.2">ABOUT</text>
-  <line x1="36" y1="60" x2="1244" y2="60" stroke="#2E1A1C" stroke-width="1"/>
+  <rect x="36" y="28" width="12" height="12" rx="3" fill="#00F0FF"/>
+  <rect x="52" y="28" width="12" height="12" rx="3" fill="#A855F7"/>
+  <rect x="68" y="28" width="12" height="12" rx="3" fill="#6D28D9"/>
+  <text x="94" y="39" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#EAF6FF">$ git log --graph --oneline</text>
+  <text x="1244" y="39" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#8B9DC3" letter-spacing="1.2">ABOUT</text>
+  <line x1="36" y1="60" x2="1244" y2="60" stroke="#1E2B4D" stroke-width="1"/>
 </g>
-<line class="branch-bg" x1="56" y1="104" x2="56" y2="266" stroke="#24100F" stroke-width="3" stroke-linecap="round"/>
-<line class="branch-line" x1="56" y1="104" x2="56" y2="266" stroke="#FF5A5E" stroke-width="3" stroke-linecap="round" stroke-dasharray="162" stroke-dashoffset="0"/>
+<line class="branch-bg" x1="56" y1="104" x2="56" y2="266" stroke="#131C35" stroke-width="3" stroke-linecap="round"/>
+<line class="branch-line" x1="56" y1="104" x2="56" y2="266" stroke="#00F0FF" stroke-width="3" stroke-linecap="round" stroke-dasharray="162" stroke-dashoffset="0"/>
 <g class="log-row row-0">
-  <rect x="82" y="84" width="1162" height="40" rx="8" fill="#1D0E0F" stroke="#2E1A1C" stroke-width="1"/>
-  <rect class="commit-node" x="49" y="97" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#140A0B" stroke-width="2"/>
-  <text x="98" y="109" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#FF5A5E">e2b8ad8</text>
-  <rect x="174" y="93" width="122" height="22" rx="5" fill="#221112" stroke="#FF5A5E" stroke-width="1"/>
-  <text x="235" y="108" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#FF5A5E">(HEAD -&gt; main)</text>
-  <text x="310" y="109" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="400" fill="#FBF3EC">feat: building EYVA AI personal desktop voice assistant</text>
-  <text x="1226" y="109" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A98F8B">today</text>
+  <rect x="82" y="84" width="1162" height="40" rx="8" fill="#10172C" stroke="#1E2B4D" stroke-width="1"/>
+  <rect class="commit-node" x="49" y="97" width="14" height="14" rx="3" fill="#00F0FF" stroke="#0A0F1E" stroke-width="2"/>
+  <text x="98" y="109" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#00F0FF">e2b8ad8</text>
+  <rect x="174" y="93" width="122" height="22" rx="5" fill="#161E38" stroke="#00F0FF" stroke-width="1"/>
+  <text x="235" y="108" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#00F0FF">(HEAD -&gt; main)</text>
+  <text x="310" y="109" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="400" fill="#EAF6FF">feat: building EYVA AI personal desktop voice assistant</text>
+  <text x="1226" y="109" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#8B9DC3">today</text>
 </g>
 <g class="log-row row-1">
   <rect x="82" y="138" width="1162" height="40" rx="8" fill="transparent" stroke="transparent" stroke-width="1"/>
-  <rect class="commit-node" x="49" y="151" width="14" height="14" rx="3" fill="#E1141A" stroke="#140A0B" stroke-width="2"/>
-  <text x="98" y="163" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#A98F8B">5900dd4</text>
+  <rect class="commit-node" x="49" y="151" width="14" height="14" rx="3" fill="#A855F7" stroke="#0A0F1E" stroke-width="2"/>
+  <text x="98" y="163" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#8B9DC3">5900dd4</text>
   
-  <text x="186" y="163" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="400" fill="#FBF3EC">chore: exploring Python, AI, ML, and PySide6 desktop UI</text>
-  <text x="1226" y="163" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A98F8B">this week</text>
+  <text x="186" y="163" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="400" fill="#EAF6FF">chore: exploring Python, AI, ML, and PySide6 desktop UI</text>
+  <text x="1226" y="163" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#8B9DC3">this week</text>
 </g>
 <g class="log-row row-2">
   <rect x="82" y="192" width="1162" height="40" rx="8" fill="transparent" stroke="transparent" stroke-width="1"/>
-  <rect class="commit-node" x="49" y="205" width="14" height="14" rx="3" fill="#E1141A" stroke="#140A0B" stroke-width="2"/>
-  <text x="98" y="217" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#A98F8B">4078d29</text>
+  <rect class="commit-node" x="49" y="205" width="14" height="14" rx="3" fill="#A855F7" stroke="#0A0F1E" stroke-width="2"/>
+  <text x="98" y="217" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#8B9DC3">4078d29</text>
   
-  <text x="186" y="217" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="400" fill="#FBF3EC">release: shipped EYVA AI with Gemini API, STT and TTS</text>
-  <text x="1226" y="217" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A98F8B">last month</text>
+  <text x="186" y="217" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="400" fill="#EAF6FF">release: shipped EYVA AI with Gemini API, STT and TTS</text>
+  <text x="1226" y="217" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#8B9DC3">last month</text>
 </g>
 <g class="log-row row-3">
   <rect x="82" y="246" width="1162" height="40" rx="8" fill="transparent" stroke="transparent" stroke-width="1"/>
-  <rect class="commit-node" x="49" y="259" width="14" height="14" rx="3" fill="#E1141A" stroke="#140A0B" stroke-width="2"/>
-  <text x="98" y="271" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#A98F8B">6608b5d</text>
+  <rect class="commit-node" x="49" y="259" width="14" height="14" rx="3" fill="#A855F7" stroke="#0A0F1E" stroke-width="2"/>
+  <text x="98" y="271" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#8B9DC3">6608b5d</text>
   
-  <text x="186" y="271" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="400" fill="#FBF3EC">init: started Computer Science and software dev journey</text>
-  <text x="1226" y="271" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A98F8B">2024</text>
+  <text x="186" y="271" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="400" fill="#EAF6FF">init: started Computer Science and software dev journey</text>
+  <text x="1226" y="271" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#8B9DC3">2024</text>
 </g>
 
 </svg>

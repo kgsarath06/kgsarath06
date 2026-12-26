@@ -1,17 +1,17 @@
 export const DEFAULT_THEME = {
   light: {
-    bg: '#FBF3EC',
-    border: '#EAD3CC',
-    text: '#1E0B0C',
-    muted: '#7A5E5A',
-    squares: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
+    bg: '#F3F7FC',
+    border: '#D4E0F2',
+    text: '#0B132B',
+    muted: '#526487',
+    squares: ['#E2EAF6', '#BAE6FD', '#38BDF8', '#7C3AED', '#4C1D95'],
   },
   dark: {
-    bg: '#140A0B',
-    border: '#2E1A1C',
-    text: '#FBF3EC',
-    muted: '#A98F8B',
-    squares: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
+    bg: '#0A0F1E',
+    border: '#1E2B4D',
+    text: '#EAF6FF',
+    muted: '#8B9DC3',
+    squares: ['#131C35', '#2D1B69', '#6D28D9', '#A855F7', '#00F0FF'],
   },
 };
 
@@ -24,12 +24,12 @@ export function resolvePalette(mode, configTheme = {}) {
     : base.squares;
 
   const portraitShades = isDark
-    ? ['#3A0B0E', '#5A0D12', '#7A1016', '#9A1218', '#C51319', '#E1141A', '#FF5A5E']
-    : ['#F6D6CF', '#F7C6BF', '#F3A89F', '#F08A80', '#E1141A', '#B80E14', '#7D080D'];
+    ? ['#1A1446', '#351B75', '#5B21B6', '#7C3AED', '#A855F7', '#22D3EE', '#00F0FF']
+    : ['#CFFAFE', '#67E8F9', '#38BDF8', '#818CF8', '#7C3AED', '#4C1D95', '#0B132B'];
 
   const languageShades = isDark
-    ? ['#FF5A5E', '#E1141A', '#9A1218', '#C94A4A', '#5A0D12', '#7D5E5A']
-    : ['#E1141A', '#9A0B10', '#F08A80', '#C94A4A', '#F7C6BF', '#A5837E'];
+    ? ['#00F0FF', '#A855F7', '#38BDF8', '#7C3AED', '#22D3EE', '#64748B']
+    : ['#00B4D8', '#7C3AED', '#38BDF8', '#A855F7', '#4338CA', '#64748B'];
 
   return {
     mode,
@@ -40,13 +40,14 @@ export function resolvePalette(mode, configTheme = {}) {
     muted: override.muted || base.muted,
     squares,
     empty: squares[0],
-    accent: isDark ? '#FF5A5E' : '#E1141A',
-    accentStrong: isDark ? '#FF5A5E' : '#9A0B10',
-    accentMid: isDark ? '#E1141A' : '#E1141A',
-    accentSoft: isDark ? '#5A0D12' : '#F7C6BF',
-    tileBg: isDark ? '#1D0E0F' : '#F5E8E0',
-    pillBg: isDark ? '#221112' : '#F3E4DC',
-    subtleBorder: isDark ? '#3B2124' : '#E3C8C0',
+    accent: isDark ? '#00F0FF' : '#00A8CC',
+    accentStrong: isDark ? '#00F0FF' : '#6D28D9',
+    accentPurple: isDark ? '#A855F7' : '#7C3AED',
+    accentMid: isDark ? '#A855F7' : '#7C3AED',
+    accentSoft: isDark ? '#2D1B69' : '#BAE6FD',
+    tileBg: isDark ? '#10172C' : '#E9F0FA',
+    pillBg: isDark ? '#161E38' : '#E6EBF8',
+    subtleBorder: isDark ? '#27365E' : '#C6D6EE',
     portraitShades,
     languageShades,
   };

@@ -51,48 +51,35 @@ export async function renderStatsCard({ data, palette }) {
       ? 0
       : Math.max(1, Math.min(maxBlocks, Math.round((Math.log10(metric.value + 1) / logDenom) * maxBlocks)));
 
-    // Ghost background slots
     for (let b = 0; b < maxBlocks; b += 1) {
       const y = baseY - (b + 1) * (blockH + blockGap);
       towersSvg.push(`<rect x="${fmt(x)}" y="${fmt(y)}" width="${blockW}" height="${blockH}" rx="3.5" fill="${palette.empty}" opacity="0.55"/>`);
     }
 
-    // Active stacked blocks
     for (let b = 0; b < filled; b += 1) {
       const y = baseY - (b + 1) * (blockH + blockGap);
       const shadeIdx = b >= filled - 2 ? 4 : b >= Math.floor(filled * 0.5) ? 3 : b >= 1 ? 2 : 1;
       const fill = palette.squares[shadeIdx];
       const delayKey = `${colIdx}-${b}`;
-      const startPct = 4 + colIdx * 3.8 + b * 1.4;
-      const landPct = startPct + 4.5;
+      const delay = fmt(0.15 + colIdx * 0.18 + b * 0.06, 2);
 
       towersSvg.push(`<rect class="blk b-${delayKey}" x="${fmt(x)}" y="${fmt(y)}" width="${blockW}" height="${blockH}" rx="3.5" fill="${fill}"/>`);
-      towerCss.push(`@keyframes drop${colIdx}_${b} {
-  0%, ${fmt(startPct, 1)}% { opacity: 0; transform: translateY(-28px); }
-  ${fmt(landPct, 1)}%, 88% { opacity: 1; transform: translateY(0px); }
-  94%, 100% { opacity: 0; transform: translateY(6px); }
-}
-.b-${delayKey} { animation: drop${colIdx}_${b} 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }`);
+      towerCss.push(`.b-${delayKey} { animation: dropBlk 0.42s cubic-bezier(0.22, 1, 0.36, 1) ${delay}s 1 both; }`);
     }
 
     const numY = baseY - filled * (blockH + blockGap) - 12;
-    const numStart = 8 + colIdx * 3.8 + filled * 1.4;
+    const numDelay = fmt(0.3 + colIdx * 0.18 + filled * 0.06, 2);
     towersSvg.push(`<text class="num n-${colIdx}" x="${fmt(x + blockW / 2)}" y="${fmt(numY)}" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="700" fill="${palette.text}">${escapeXml(formatNumber(metric.value))}</text>`);
     towersSvg.push(`<text x="${fmt(x + blockW / 2)}" y="${baseY + 24}" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="${palette.muted}">${escapeXml(metric.key)}</text>`);
 
-    towerCss.push(`@keyframes numPop${colIdx} {
-  0%, ${fmt(numStart, 1)}% { opacity: 0; transform: translateY(-8px); }
-  ${fmt(numStart + 5, 1)}%, 88% { opacity: 1; transform: translateY(0px); }
-  94%, 100% { opacity: 0; transform: translateY(-4px); }
-}
-.n-${colIdx} { animation: numPop${colIdx} 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }`);
+    towerCss.push(`.n-${colIdx} { animation: numPop 0.4s ease-out ${numDelay}s 1 both; }`);
   });
 
   const body = `
 ${buildCardShell({ width: WIDTH, height: HEIGHT, palette })}
 <g>
   <rect x="28" y="26" width="12" height="12" rx="3" fill="${palette.accent}"/>
-  <rect x="44" y="26" width="12" height="12" rx="3" fill="${palette.squares[2]}"/>
+  <rect x="44" y="26" width="12" height="12" rx="3" fill="${palette.accentPurple}"/>
   <text x="68" y="37" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="${palette.text}" letter-spacing="0.8">STATS</text>
   ${isSample ? sampleBadge(WIDTH - 124, 21, palette) : `<text x="${WIDTH - 28}" y="37" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="400" fill="${palette.muted}">log scale</text>`}
   <line x1="28" y1="56" x2="${WIDTH - 28}" y2="56" stroke="${palette.border}" stroke-width="1"/>
@@ -106,6 +93,14 @@ ${towersSvg.join('\n')}
 .blk, .num {
   transform-box: fill-box;
   transform-origin: center;
+}
+@keyframes dropBlk {
+  0% { opacity: 0; transform: translateY(-28px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+@keyframes numPop {
+  0% { opacity: 0; transform: translateY(-8px); }
+  100% { opacity: 1; transform: translateY(0px); }
 }
 ${towerCss.join('\n')}
 @media (prefers-reduced-motion: reduce) {

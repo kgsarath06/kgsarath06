@@ -26,7 +26,7 @@ export async function renderLinkCard({ link, index, palette }) {
     x: 31,
     y: 30,
     size: 24,
-    color: palette.accentStrong,
+    color: index % 2 === 0 ? palette.accentStrong : palette.accentPurple,
   });
 
   const squares = [0, 1, 2].map((i) => {
@@ -45,15 +45,9 @@ ${buildCardShell({ width: WIDTH, height: HEIGHT, palette, radius: 14 })}
 </g>
 `;
 
-  const offset = index * 3;
   const sqCss = [0, 1, 2].map((i) => {
-    const s = 4 + offset + i * 2.5;
-    return `@keyframes lkSq${i} {
-  0%, ${fmt(s, 1)}% { opacity: 0.25; transform: scale(0.5); }
-  ${fmt(s + 3.5, 1)}%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.25; transform: scale(0.5); }
-}
-.lks-${i} { animation: lkSq${i} 11s ease-in-out infinite; }`;
+    const delay = fmt(0.3 + index * 0.12 + i * 0.07, 2);
+    return `.lks-${i} { animation: lkSq 0.38s ease-out ${delay}s 1 both; }`;
   }).join('\n');
 
   const css = `
@@ -62,12 +56,15 @@ ${buildCardShell({ width: WIDTH, height: HEIGHT, palette, radius: 14 })}
   transform-origin: center;
 }
 .lk-body {
-  animation: lkFade 11s ease-out infinite;
+  animation: lkFade 0.5s ease-out ${fmt(0.12 + index * 0.12, 2)}s 1 both;
 }
 @keyframes lkFade {
-  0%, ${fmt(2 + offset * 0.8, 1)}% { opacity: 0; transform: translateY(4px); }
-  ${fmt(9 + offset * 0.8, 1)}%, 88% { opacity: 1; transform: translateY(0px); }
-  94%, 100% { opacity: 0; transform: translateY(3px); }
+  0% { opacity: 0; transform: translateY(4px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+@keyframes lkSq {
+  0% { opacity: 0.25; transform: scale(0.5); }
+  100% { opacity: 1; transform: scale(1); }
 }
 ${sqCss}
 @media (prefers-reduced-motion: reduce) {

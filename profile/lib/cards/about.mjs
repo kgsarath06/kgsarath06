@@ -36,7 +36,7 @@ export async function renderAboutCard({ config, palette }) {
   const rowsSvg = items.map((item, idx) => {
     const cy = topY + idx * rowH + 22;
     const isHead = idx === 0;
-    const nodeColor = isHead ? palette.accent : palette.squares[3];
+    const nodeColor = isHead ? palette.accent : palette.accentPurple;
     const hashColor = isHead ? palette.accentStrong : palette.muted;
     const msgX = isHead ? 310 : 186;
     const maxMsgChars = isHead ? 70 : 80;
@@ -45,7 +45,7 @@ export async function renderAboutCard({ config, palette }) {
       : item.message;
 
     return `<g class="log-row row-${idx}">
-  ${idx < items.length ? `<rect x="82" y="${cy - 20}" width="1162" height="40" rx="8" fill="${isHead ? palette.tileBg : 'transparent'}" stroke="${isHead ? palette.border : 'transparent'}" stroke-width="1"/>` : ''}
+  <rect x="82" y="${cy - 20}" width="1162" height="40" rx="8" fill="${isHead ? palette.tileBg : 'transparent'}" stroke="${isHead ? palette.border : 'transparent'}" stroke-width="1"/>
   <rect class="commit-node" x="${lineX - 7}" y="${cy - 7}" width="14" height="14" rx="3" fill="${nodeColor}" stroke="${palette.bg}" stroke-width="2"/>
   <text x="98" y="${cy + 5}" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="${hashColor}">${escapeXml(item.hash)}</text>
   ${isHead ? `<rect x="174" y="${cy - 11}" width="122" height="22" rx="5" fill="${palette.pillBg}" stroke="${palette.accent}" stroke-width="1"/>
@@ -56,22 +56,16 @@ export async function renderAboutCard({ config, palette }) {
   }).join('\n');
 
   const rowCss = items.map((_, idx) => {
-    const startPct = 5 + idx * 7;
-    const endPct = startPct + 6;
-    return `@keyframes rowIn${idx} {
-  0%, ${fmt(startPct, 1)}% { opacity: 0; transform: translateX(-10px); }
-  ${fmt(endPct, 1)}%, 88% { opacity: 1; transform: translateX(0px); }
-  95%, 100% { opacity: 0; transform: translateX(-6px); }
-}
-.row-${idx} { animation: rowIn${idx} 11.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }`;
+    const delay = fmt(0.2 + idx * 0.28, 2);
+    return `.row-${idx} { animation: rowIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) ${delay}s 1 both; }`;
   }).join('\n');
 
   const body = `
 ${buildCardShell({ width: WIDTH, height, palette })}
 <g>
   <rect x="36" y="28" width="12" height="12" rx="3" fill="${palette.accent}"/>
-  <rect x="52" y="28" width="12" height="12" rx="3" fill="${palette.squares[2]}"/>
-  <rect x="68" y="28" width="12" height="12" rx="3" fill="${palette.squares[1]}"/>
+  <rect x="52" y="28" width="12" height="12" rx="3" fill="${palette.accentPurple}"/>
+  <rect x="68" y="28" width="12" height="12" rx="3" fill="${palette.squares[2]}"/>
   <text x="94" y="39" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="${palette.text}">${escapeXml(heading)}</text>
   <text x="1244" y="39" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="${palette.muted}" letter-spacing="1.2">ABOUT</text>
   <line x1="36" y1="60" x2="1244" y2="60" stroke="${palette.border}" stroke-width="1"/>
@@ -83,16 +77,19 @@ ${rowsSvg}
 
   const css = `
 .branch-line {
-  animation: drawBranch 11.5s ease-in-out infinite;
+  animation: drawBranch 1.3s ease-out 0.15s 1 both;
 }
 @keyframes drawBranch {
-  0%, 4% { stroke-dashoffset: ${fmt(branchLen)}; opacity: 0.25; }
-  30%, 88% { stroke-dashoffset: 0; opacity: 1; }
-  95%, 100% { stroke-dashoffset: ${fmt(branchLen)}; opacity: 0; }
+  0% { stroke-dashoffset: ${fmt(branchLen)}; opacity: 0.25; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
 }
 .log-row {
   transform-box: fill-box;
   transform-origin: left center;
+}
+@keyframes rowIn {
+  0% { opacity: 0; transform: translateX(-10px); }
+  100% { opacity: 1; transform: translateX(0px); }
 }
 ${rowCss}
 @media (prefers-reduced-motion: reduce) {

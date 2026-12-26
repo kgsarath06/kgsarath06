@@ -55,7 +55,6 @@ export async function renderLanguagesCard({ data, palette }) {
     boldText: boldChars,
   });
 
-  // 10x10 waffle grid
   const sq = 20;
   const gap = 4;
   const gridX = 36;
@@ -78,24 +77,15 @@ export async function renderLanguagesCard({ data, palette }) {
     const x = gridX + col * (sq + gap);
     const y = gridY + row * (sq + gap);
     const color = cellColors[i]?.color || palette.empty;
-    const wave = Math.floor(i / 5); // 0..19 CSS animation groups
+    const wave = Math.floor(i / 5);
     gridRects.push(`<rect class="wf-sq w-${wave}" x="${fmt(x)}" y="${fmt(y)}" width="${sq}" height="${sq}" rx="4" fill="${color}"/>`);
   }
 
   for (let w = 0; w < 20; w += 1) {
-    const startPct = 3 + w * 1.45;
-    const peakPct = startPct + 2.5;
-    const settlePct = startPct + 4.2;
-    waveCss.push(`@keyframes wfIn${w} {
-  0%, ${fmt(startPct, 1)}% { opacity: 0.14; transform: scale(0.45); }
-  ${fmt(peakPct, 1)}% { opacity: 1; transform: scale(1.1); }
-  ${fmt(settlePct, 1)}%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0.14; transform: scale(0.45); }
-}
-.w-${w} { animation: wfIn${w} 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }`);
+    const delay = fmt(0.1 + w * 0.075, 2);
+    waveCss.push(`.w-${w} { animation: wfIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) ${delay}s 1 both; }`);
   }
 
-  // Right legend
   const legX = 308;
   const legY = 98;
   const legGap = 36;
@@ -112,20 +102,15 @@ export async function renderLanguagesCard({ data, palette }) {
   }).join('\n');
 
   const legCss = allocated.map((_, idx) => {
-    const startPct = 6 + idx * 4;
-    return `@keyframes legIn${idx} {
-  0%, ${fmt(startPct, 1)}% { opacity: 0; transform: translateX(8px); }
-  ${fmt(startPct + 6, 1)}%, 88% { opacity: 1; transform: translateX(0px); }
-  94%, 100% { opacity: 0; transform: translateX(6px); }
-}
-.lg-${idx} { animation: legIn${idx} 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }`;
+    const delay = fmt(0.2 + idx * 0.16, 2);
+    return `.lg-${idx} { animation: legIn 0.45s ease-out ${delay}s 1 both; }`;
   }).join('\n');
 
   const body = `
 ${buildCardShell({ width: WIDTH, height: HEIGHT, palette })}
 <g>
   <rect x="28" y="26" width="12" height="12" rx="3" fill="${palette.accent}"/>
-  <rect x="44" y="26" width="12" height="12" rx="3" fill="${palette.squares[3]}"/>
+  <rect x="44" y="26" width="12" height="12" rx="3" fill="${palette.accentPurple}"/>
   <text x="68" y="37" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="${palette.text}" letter-spacing="0.8">LANGUAGES</text>
   ${isSample ? sampleBadge(WIDTH - 124, 21, palette) : `<text x="${WIDTH - 28}" y="37" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="400" fill="${palette.muted}">1 square = 1%</text>`}
   <line x1="28" y1="56" x2="${WIDTH - 28}" y2="56" stroke="${palette.border}" stroke-width="1"/>
@@ -147,6 +132,15 @@ ${buildCardShell({ width: WIDTH, height: HEIGHT, palette })}
 .leg-row {
   transform-box: fill-box;
   transform-origin: left center;
+}
+@keyframes wfIn {
+  0% { opacity: 0.14; transform: scale(0.45); }
+  58% { opacity: 1; transform: scale(1.1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes legIn {
+  0% { opacity: 0; transform: translateX(8px); }
+  100% { opacity: 1; transform: translateX(0px); }
 }
 ${waveCss.join('\n')}
 ${legCss}
