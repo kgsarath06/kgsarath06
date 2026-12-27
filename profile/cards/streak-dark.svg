@@ -13,7 +13,7 @@
   font-style: normal;
   font-weight: 700;
   font-display: block;
-  src: url(data:font/woff2;base64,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) format('woff2');
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAZIABAAAAAAC/wAAAXuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAgQwRCAqMCIlKCywAATYCJAMsBCAFhEYHIAwHG34JM6O2g3GqJ/svDuzGH68gYi5TDS8qUb99xZ9YyLfC65xVkHiAq7DCWEYsnquKKY6zz5jDCII5stlNDpICEbvTda8A3bMkFBKYXWHovfwmrTOFvM5kXa6RLNg2S713ALX9OuL3HAD9D+BP/7mhpUZxCGo+O7zq2JraAsoKxSeLQlbV6aovAMuyAuL4pkpUA0qi2Qk1CagnzDIhxQbdTQrW2RMRaA1IKbQR2mkvBGq99RaLl67erFkJdwWB2lBD5cBnO54+cPmstjBlXJnb81UN5M3Mg1Vseew1MbZJKi5vWLtyId7U343i1p33mGcVo/uLR78McmjW6a9BCM0SnSUGy2vHjl8OnLh84HS0EzorFUJGexBIiMZ8ldxO/gGJAp2nCvFjl66jp/YKtf4mWmSJFVZZZ4sDDrvkxl3R33gLuolrbfQXmi817FWveMkLnvGUh9xbcDlC3FU7x3QBI9Gb+E5ex+gylAqh4VmZSQY21lx1qtr7t+5o07Fj2+5qVHNfH75wuIvT5Ty8A47DMAziFO7yQ+pGH7v84wnYDM8y0KIf49hrlsqpBkmwEx4uhZnRM/1TrPGE+Gya4xNQ16POPCBbrq2A4+NgcyfoEGwPAzbiWCfAEwLYABugH3q8uA9vKBmDV25Bhk146IouuaYidYg6S7DGtUXXElKVbnZH41ncc/B4qzqGiMJionKTqAlautA9S6hE11CU4+WYVjWdV5Q61X3mgiCE2AlbmEbw2buArDGcdfzH1FmBYfiZ6Pg1BaKinriRkMJg06DwkigMRniZwBS8AlpRGKMJCe1XlprCMhp+Eu6mQ9B7hY1e9dm4HyZeYCp9JsUJ3Oqs6nj81qALo2ET8Qb9UuxuqT9cCJE1LlcnmH/sixse//j45ftf9J/x5tDFrJeu77bMznZZnkvm+k8dtU8LWFrDsqBp27HCt0q3pMEEoS/Ek+KfEPpNnGT2iZO53JOIfUcAXqVJkJKIYlMpCSdIjTZGSsPKY0kGoSraQjWEYujYHWk0RoLt9Uez8mdHMiOfyrPAl7vov4tyN8uLgal+zDJ9+tLpNwbvPOqs87bdO0BXv+JNM6+FavTN+UrFRq+bJ5rtje4FBrAqTYwURRSbCgXZDo2WKeF3tmDMvzuLRGiTFCIkJDeRBpjq3+tTQnlEodNlPz0fnX3srHfu/JTwCUQ+KUwBTmXMCmSBrmM424RE9AJ78dYjnEPuwUDRvin2xwSa1FEZ4D+GVUCC4NrSySlqmBr0F5yb8lAagd9jz1X+qXAMsKr04QqDH9tOSgmBnmw/FmcOVcBv7e6o12RP03tn8FbWOatOy5Ft5iP8YaayT1WPiAzINrza2aBQIWQpT1s6WFg2gX/aN+4XI5dE94pOldWkfHqy8cQrj6kfmZx4Wmk1Daf5OnQm0vH5NHkmSYOh5q3gMqmZPmb09yU296PpyeNvVrYHO2i9wRx3MUuBrL1RdcziXfNLrNzUxJhb0x7tDJiMtownBW55yPTB261nMCO17m1SFayvhUdObvuCVWnjQklUIVNgCA9odTGcr0mTB4SMOCBNLHpjUj01hfwXKQSbc8/+++w5J992+OLMFTlgPeLrb/7gWNbQYb7wadExQC3bT4t1agaJgztK1bFG3WUXE8WIQCCnlnDhO+Fwu9n/NxfFT/j0nccewKefvPXPn7NNp7/4hUYJgr9fn9sHcO8wRHCnRm630yBrLJcRVltOXm2Gsb9ruqUWGWqxTWYh0MU9mj2rcZvjColWbipEWeHVsEDo7TuQ2voAFGZ7AJRGOwsa9LSZ1mikkXRBa31Bo2ZdQTut1c+hvRobjclnozl9JZpJ7inymX2aScYTFQNTUZSiyVzZnM/lOQ4mXs1ESxRTKieHvmuG4BICwXLdDOcyU75gtOQGhfzwykr9ByqUQahwROmJwquq+IFjxtWAMY1ceZatlE8xe0tn7VQriXxpkmplS0elUHHIeJ4rnhyMre5y976/F++AfnnPda82uvzdZQggol+M/0+5vzwH) format('woff2');
 }
 
 .cal-sq, .st-sq {
@@ -90,18 +90,17 @@
 </g>
 <g id="month-labels">
   <text x="38" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Dec</text>
-  <text x="68.4" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Jan</text>
-  <text x="129.2" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Feb</text>
-  <text x="190" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Mar</text>
-  <text x="266" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Apr</text>
-  <text x="326.8" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">May</text>
-  <text x="402.8" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Jun</text>
-  <text x="463.6" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Jul</text>
-  <text x="524.4" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Aug</text>
-  <text x="600.4" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Sep</text>
-  <text x="661.2" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Oct</text>
-  <text x="722" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Nov</text>
-  <text x="798" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Dec</text>
+  <text x="114" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Feb</text>
+  <text x="174.8" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Mar</text>
+  <text x="250.8" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Apr</text>
+  <text x="311.6" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">May</text>
+  <text x="387.6" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Jun</text>
+  <text x="448.4" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Jul</text>
+  <text x="509.2" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Aug</text>
+  <text x="585.2" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Sep</text>
+  <text x="646" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Oct</text>
+  <text x="706.8" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Nov</text>
+  <text x="782.8" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Dec</text>
 </g>
 <g id="cal-grid">
   <rect class="cal-sq cc-0" x="38" y="104" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
@@ -449,14 +448,14 @@
   <rect class="cal-sq cc-11" x="767.6" y="195.2" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="782.8" y="104" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="782.8" y="119.2" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
-  <rect class="cal-sq cc-12" x="782.8" y="134.4" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
+  <rect class="cal-sq cc-12" x="782.8" y="134.4" width="12.2" height="12.2" rx="2.6" fill="#6D28D9"/>
   <rect class="cal-sq cc-12" x="782.8" y="149.6" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="782.8" y="164.8" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="782.8" y="180" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="782.8" y="195.2" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="798" y="104" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="798" y="119.2" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
-  <rect class="cal-sq cc-12" x="798" y="134.4" width="12.2" height="12.2" rx="2.6" fill="#2D1B69"/>
+  <rect class="cal-sq cc-12" x="798" y="134.4" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="798" y="149.6" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="798" y="164.8" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="798" y="180" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
@@ -466,19 +465,13 @@
   <rect class="cal-sq cc-12" x="813.2" y="134.4" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="813.2" y="149.6" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
   <rect class="cal-sq cc-12" x="813.2" y="164.8" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
-  <rect class="cal-sq cc-12" x="813.2" y="180" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
-  <rect class="cal-sq cc-12" x="813.2" y="195.2" width="12.2" height="12.2" rx="2.6" fill="#6D28D9"/>
+  <rect class="cal-sq cc-12" x="813.2" y="180" width="12.2" height="12.2" rx="2.6" fill="#00F0FF"/>
+  <rect class="cal-sq cc-12" x="813.2" y="195.2" width="12.2" height="12.2" rx="2.6" fill="#00F0FF"/>
   <rect class="cal-sq cc-12" x="828.4" y="104" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
-  <rect class="cal-sq cc-12" x="828.4" y="119.2" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
-  <rect class="cal-sq cc-12" x="828.4" y="134.4" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
-  <rect class="cal-sq cc-12" x="828.4" y="149.6" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
-  <rect class="cal-sq cc-12" x="828.4" y="164.8" width="12.2" height="12.2" rx="2.6" fill="#131C35"/>
-  <rect class="cal-sq cc-12" x="828.4" y="180" width="12.2" height="12.2" rx="2.6" fill="#00F0FF"/>
-  <rect class="cal-sq cc-12" x="828.4" y="195.2" width="12.2" height="12.2" rx="2.6" fill="#6D28D9"/>
 </g>
 <g id="streak-overlay">
-  <rect class="st-sq st-0" x="827.9" y="179.5" width="13.2" height="13.2" rx="3" fill="#00F0FF" stroke="#EAF6FF" stroke-width="1"/>
-  <rect class="st-sq st-9" x="827.9" y="194.7" width="13.2" height="13.2" rx="3" fill="#00F0FF" stroke="#EAF6FF" stroke-width="1"/>
+  <rect class="st-sq st-0" x="812.7" y="179.5" width="13.2" height="13.2" rx="3" fill="#00F0FF" stroke="#EAF6FF" stroke-width="1"/>
+  <rect class="st-sq st-9" x="812.7" y="194.7" width="13.2" height="13.2" rx="3" fill="#00F0FF" stroke="#EAF6FF" stroke-width="1"/>
 </g>
 <g>
   <text x="38" y="230.39999999999998" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3">Longest streak highlighted</text>
@@ -493,7 +486,7 @@
 <line x1="876" y1="74" x2="876" y2="256" stroke="#1E2B4D" stroke-width="1"/>
 <g class="stat-col">
   <text x="908" y="94" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3" letter-spacing="0.8">TOTAL CONTRIBUTIONS</text>
-  <text x="908" y="122" font-family="'JetBrains Mono', monospace" font-size="24" font-weight="700" fill="#EAF6FF">13</text>
+  <text x="908" y="122" font-family="'JetBrains Mono', monospace" font-size="24" font-weight="700" fill="#EAF6FF">10</text>
 
   <line x1="908" y1="138" x2="1244" y2="138" stroke="#1E2B4D" stroke-width="1"/>
   <text x="908" y="160" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="400" fill="#8B9DC3" letter-spacing="0.8">CURRENT STREAK</text>
